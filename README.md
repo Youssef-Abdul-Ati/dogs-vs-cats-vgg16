@@ -132,6 +132,8 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - The creators of VGG16 for the pre-trained model
 - The open-source community for various tools and libraries
 
+
+
 ---
 
 **Built with ❤️ for the computer vision community**
